@@ -4,6 +4,10 @@ import RegistrationForm from './containers/RegistrationForm'
 import PersonalInfo from './containers/PersonalInfo'
 import DeliveryInfo from './containers/DeliveryInfo'
 import BuyInfo from './containers/BuyInfo'
+import { createRequire } from 'module';
+
+var require = createRequire(import.meta.url);
+var module = { exports: {} };
 
 function App() {
 	return (
@@ -24,4 +28,4 @@ function App() {
 	)
 }
 
-export default App
+export default App;
